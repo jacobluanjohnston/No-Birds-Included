@@ -5,8 +5,7 @@ multi-target tracker on simulated data, using Stone Soup.
 
 ## Blueprint
 
-The full project plan is a one-sheet blueprint:
-[view the picture](docs/blueprint.png) or [download the PDF](docs/blueprint.pdf).
+The full project plan is a one-sheet blueprint: [https://claude.ai/artifact/65gg5SaxF1YtS4KotAG6RJ](https://claude.ai/artifact/65gg5SaxF1YtS4KotAG6RJ).
 
 ## 1. Simulated ground truth
 
