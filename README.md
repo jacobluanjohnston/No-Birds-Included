@@ -3,6 +3,11 @@
 Learning project: a drone sensing pipeline. Step one is a
 multi-target tracker on simulated data, using Stone Soup.
 
+## Blueprint
+
+The full project plan is a one-sheet blueprint:
+[view the picture](docs/blueprint.png) or [download the PDF](docs/blueprint.pdf).
+
 ## 1. Simulated ground truth
 
 Four targets cross a 20 by 20 area. Each row is a different random
