@@ -20,3 +20,12 @@ The fake sensor reports noisy positions (blue), misses some, and
 adds false alarms (red).
 
 ![Detections](docs/figures/sensor_detections.png)
+
+## Background: the Kalman filter
+
+The tracker is built on the Kalman filter. [docs/kalman_filter.md](docs/kalman_filter.md)
+explains how it works and derives its equations.
+
+- Video introduction: [Why Kalman Filters Work So Well](https://www.youtube.com/watch?v=zFmO_b05jU4) by The Synthetic Mind
+- Reference textbook: Bar-Shalom, Li and Kirubarajan, *Estimation with Applications to Tracking and Navigation* (Wiley, 2001)
+- Original paper: Kalman, "A new approach to linear filtering and prediction problems", *Journal of Basic Engineering* (1960)
