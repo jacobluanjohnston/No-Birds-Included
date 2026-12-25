@@ -7,6 +7,55 @@ multi-target tracker on simulated data, using Stone Soup.
 
 The full project plan is a one-sheet blueprint: [https://claude.ai/artifact/65gg5SaxF1YtS4KotAG6RJ](https://claude.ai/artifact/65gg5SaxF1YtS4KotAG6RJ).
 
+## Setup
+
+You need Python 3.14 and git. The steps create a private Python
+environment (`.venv`) inside the repo, so the project's packages don't
+mix with anything else on your computer.
+
+### macOS (Terminal)
+
+```bash
+git clone https://github.com/jacobluanjohnston/No-Birds-Included.git
+cd No-Birds-Included
+python3.14 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name no-birds --display-name "No Birds (.venv)"
+```
+
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/jacobluanjohnston/No-Birds-Included.git
+cd No-Birds-Included
+py -3.14 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name no-birds --display-name "No Birds (.venv)"
+```
+
+If PowerShell refuses to run `Activate.ps1`, run
+`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, then try again.
+
+After activating, your prompt starts with `(.venv)`. Activate again in
+every new terminal before you work on the project.
+
+### Pick the kernel
+
+Always run the notebooks on the **No Birds (.venv)** kernel. Other
+kernels, such as "Python 3 (ipykernel)", may use a different Python that
+doesn't have Stone Soup installed (`No module named 'stonesoup'`).
+
+- **JupyterLab:** with `.venv` active, run `jupyter lab`. Open a
+  notebook, then choose Kernel > Change Kernel... > **No Birds (.venv)**.
+  The kernel name shows at the top right of the notebook.
+- **PyCharm:** open the repo folder. In Settings > Project > Python
+  Interpreter, choose Add Interpreter > Add Local Interpreter > Select
+  existing, and pick `.venv/bin/python` (macOS) or
+  `.venv\Scripts\python.exe` (Windows). Then open a notebook and choose
+  **No Birds (.venv)** from the kernel list in the notebook toolbar.
+
 ## 1. Simulated ground truth
 
 Four targets cross a 20 by 20 area. Each row is a different random
