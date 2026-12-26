@@ -77,11 +77,12 @@ adds false alarms (red).
 Black lines are the true paths, blue dots are real detections, red crosses are
 false alarms, and coloured lines are tracks. Colours are arbitrary.
 
-We compared two settings:
+We compared three settings:
 
 - `missed_distance`: how far a detection can be from a track's prediction, in
   units of the track's uncertainty, before it counts as a miss.
 - `min_points`: how many detections are needed to confirm a new track.
+- `coast_limit`: how long a track can go without a detection (second figure below).
 
 **Current choice: `missed_distance=2.5`, `min_points=4`.** It gives 5 tracks for
 4 targets: one main track per target, plus one false track.
