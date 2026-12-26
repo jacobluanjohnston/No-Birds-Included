@@ -70,6 +70,34 @@ adds false alarms (red).
 
 ![Detections](docs/figures/sensor_detections.png)
 
+## 3. Tracker tuning
+
+![Detections](docs/figures/tuning_grid.png)
+
+Black lines are the true paths, blue dots are real detections, red crosses are
+false alarms, and coloured lines are tracks. Colours are arbitrary.
+
+We compared two settings:
+
+- `missed_distance`: how far a detection can be from a track's prediction, in
+  units of the track's uncertainty, before it counts as a miss.
+- `min_points`: how many detections are needed to confirm a new track.
+
+**Current choice: `missed_distance=2.5`, `min_points=4`.** It gives 5 tracks for
+4 targets: one main track per target, plus one false track.
+
+- `min_points=3` creates many short false tracks from chance line-ups.
+- `min_points=5` gives no clear improvement on this run.
+
+![Coast limit grid](docs/figures/coast_grid.png)
+
+`coast_limit` is how many missed scans in a row delete a track. We keep 3 for
+now. On this run, 5 let a dead track drift far from any target. 2 is still a
+contender and will be compared using GOSPA over many random runs.
+
+Known limits: one false track survives, one track wobbles near the crossing, and
+this is a single simulated run. Next: test many random runs and score with GOSPA.
+
 ## Background: the Kalman filter
 
 The tracker is built on the Kalman filter. [docs/kalman_filter.md](docs/kalman_filter.md)
